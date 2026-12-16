@@ -1,0 +1,1 @@
+note for {{ alias("D") }} "{{ comment("D").text }}"

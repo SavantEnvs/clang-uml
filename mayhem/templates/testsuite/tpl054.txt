@@ -1,0 +1,1 @@
+' t30002 test package diagram

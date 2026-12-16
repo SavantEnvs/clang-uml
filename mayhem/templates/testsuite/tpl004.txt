@@ -1,0 +1,1 @@
+{% set e=element("A") %} note for {{ e.alias }} "{{ trim(e.comment.brief.0) }}"

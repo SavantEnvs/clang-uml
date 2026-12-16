@@ -1,0 +1,10 @@
+project: savantenvs/clang-uml
+target: decorators
+
+cmds:
+  - cmd: /mayhem/fuzz_decorators
+    libfuzzer: true
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/decorators/testsuite

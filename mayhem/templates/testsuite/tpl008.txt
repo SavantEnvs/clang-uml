@@ -1,0 +1,1 @@
+note for {{ alias("C<std::map<int,std::vector<std::vector<std::vector<std::string>>>>,3,3,3>") }} "Long template annotation"

@@ -1,0 +1,17 @@
+{# Render brief comments and todos, if any were written for an element #} {% for e in diagram.elements %} {% if existsIn(e, "comment") and existsIn(e.comment, "brief") %}
+note top of {{ e.alias }} {% if e.type == "class" %} #22AA22 {% else %} #2222AA {% endif %}
+   {% set c=e.comment %} {{ c.brief.0 }}
+end note
+{% endif %} {% if existsIn(e, "comment") and existsIn(e.comment, "todo") %} {% set c=e.comment %}  {% for t in c.todo %} note top of {{ e.alias }} #882222
+   **TODO**
+   {{ t }}
+end note
+{% endfor %}
+{% endif %} {# Render template parameters if any #} {% if existsIn(e, "comment") and existsIn(e.comment, "tparam") %} {% set c=e.comment %} 
+note top of {{ e.alias }} #AAAAFF           
+   **Template parameters**
+   {% for tp in c.tparam %}
+   //{{ tp.name }}// {{ trim(tp.description) }}        
+   {% endfor %}
+end note
+{% endif %} {% endfor %}

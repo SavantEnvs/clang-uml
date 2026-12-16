@@ -1,0 +1,3 @@
+note left of {{ alias("R") }}::ccc
+  Reference to C.
+end note

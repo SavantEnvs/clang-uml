@@ -1,0 +1,3 @@
+note right of {{ element("clanguml::t00050::A").alias }}
+   {% set e=element("clanguml::t00050::A") %} {{ e.comment.formatted }}
+end note

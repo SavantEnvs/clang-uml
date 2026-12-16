@@ -1,0 +1,1 @@
+{{ alias("Factory1") }} ..> {{ alias("ProductA1") }}

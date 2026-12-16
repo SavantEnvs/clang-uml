@@ -1,0 +1,4 @@
+    /// @uml{composition[0..1:1..*]}
+    J j;
+
+    struct BB { };

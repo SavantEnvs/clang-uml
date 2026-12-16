@@ -1,0 +1,1 @@
+note for {{ alias("A") }} "{{ trim(user_data.c_comment.comment) }}"

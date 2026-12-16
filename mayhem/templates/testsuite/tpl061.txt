@@ -1,0 +1,1 @@
+' t40001 test diagram of type {{ diagram.type }}

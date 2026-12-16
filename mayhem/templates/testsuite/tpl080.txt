@@ -1,0 +1,1 @@
+class "Boo" as C_002

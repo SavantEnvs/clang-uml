@@ -1,0 +1,1 @@
+{% set e=element("B::AA") %} note top of {{ alias("B::AA") }} : {{ e.comment.formatted }}

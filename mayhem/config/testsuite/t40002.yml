@@ -1,0 +1,39 @@
+diagrams:
+  t40002_include:
+    type: include
+    generate_links:
+      link: 'https://github.com/bkryza/clang-uml/blob/{{ git.commit }}/{{ element.source.path }}#L{{ element.source.line }}'
+      tooltip: '{% if existsIn(element, "comment") and existsIn(element.comment, "brief")  %}{{ abbrv(trim(replace(element.comment.brief.0, "\n+", " ")), 256) }}{% else %}{{ element.name }}{% endif %}'
+    # Provide the files to parse in order to look
+    # for #include directives
+    glob:
+      - src/t40002.cc
+      - src/lib1/lib1.cc
+      - src/lib2/lib2.cc
+    include:
+      # Include only files belonging to these paths relative to relative_to
+      paths:
+        - .
+    exclude:
+      paths:
+        # Exclude single header relative to relative_to
+        - include/lib2/lib2_detail.h
+    plantuml:
+      before:
+        - "' t40002 test include diagram"
+  t40002_include_no_packages:
+    type: include
+    generate_packages: false
+    glob:
+      - src/t40002.cc
+      - src/lib1/lib1.cc
+      - src/lib2/lib2.cc
+    include:
+      paths:
+        - .
+    exclude:
+      paths:
+        - include/lib2/lib2_detail.h
+    plantuml:
+      before:
+        - "' t40002 test include diagram"

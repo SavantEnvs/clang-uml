@@ -1,0 +1,3 @@
+note bottom of {{ element("clanguml::t00080::Worker").alias }}
+   {% set e=element("clanguml::t00080::Worker") %} Name relative to '{{ e.using_namespace }}'
+end note

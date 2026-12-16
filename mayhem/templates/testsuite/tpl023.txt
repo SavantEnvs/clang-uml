@@ -1,0 +1,3 @@
+note {{ user_data.c_comment.position }} of {{ alias("A") }}
+   {{ trim(user_data.c_comment.comment) }}
+end note

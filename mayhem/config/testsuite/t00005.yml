@@ -1,0 +1,9 @@
+diagrams:
+  t00005_class:
+    type: class
+    glob:
+      - t00005.cc
+    using_namespace: clanguml::t00005
+    include:
+      namespaces:
+        - clanguml::t00005

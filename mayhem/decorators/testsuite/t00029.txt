@@ -1,0 +1,4 @@
+/// @uml{skip:t00029_class}
+template <typename T> class D {
+    T param;
+};

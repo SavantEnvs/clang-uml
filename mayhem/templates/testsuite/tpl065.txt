@@ -1,0 +1,1 @@
+N_00001(This is a lib1 include dir)-.-{{ alias("include/lib1") }}

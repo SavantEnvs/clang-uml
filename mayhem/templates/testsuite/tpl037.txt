@@ -1,0 +1,3 @@
+note right of {{ element("std::thread").alias }}
+   {% set e=element("std::thread") %} Name in root namespace
+end note

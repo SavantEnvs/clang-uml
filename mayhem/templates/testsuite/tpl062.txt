@@ -1,0 +1,1 @@
+note right of {{ alias("include/lib1") }}: This is a lib1 include dir

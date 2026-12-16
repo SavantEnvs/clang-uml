@@ -1,0 +1,12 @@
+project: savantenvs/clang-uml
+target: package-diagram
+
+cmds:
+  - cmd: /mayhem/fuzz_package_diagram
+    libfuzzer: true
+    timeout: 10
+    max_length: 8192
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/package-diagram/testsuite

@@ -1,0 +1,9 @@
+/// @uml{note:t00028_class[bottom] C class note.}
+/// This is class C.
+class C { };
+
+--
+/// @uml{note[ bottom ] F enum note.}
+enum class F { one, two, three };
+
+/// \uml{note[right] R class note.}

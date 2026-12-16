@@ -1,0 +1,8 @@
+diagrams:
+  t00045_class:
+    type: class
+    glob:
+      - t00045.cc
+    exclude:
+      namespaces:
+        - std

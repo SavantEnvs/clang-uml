@@ -1,0 +1,12 @@
+{# Render brief comments and todos, if any were written for an element #}
+{% for e in diagram.elements %}
+{% if existsIn(e, "comment") and existsIn(e.comment, "brief") %}
+note for {{ e.alias }} {% set c=e.comment %} "{{ c.brief.0 }}"
+{% endif %}
+{% if existsIn(e, "comment") and existsIn(e.comment, "todo") %}
+{% set c=e.comment %}
+{% for t in c.todo %}
+note for {{ e.alias }} "**TODO** {{ t }}"
+{% endfor %}
+{% endif %}
+{% endfor %}
